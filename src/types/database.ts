@@ -9,6 +9,8 @@ export type Database = {
                     description: string | null
                     is_completed: boolean
                     priority: 'low' | 'medium' | 'high'
+                    created_at: string
+                    updated_at: string
                 }
                 Insert: {
                     id?: string
@@ -27,7 +29,20 @@ export type Database = {
                     priority?: 'low' | 'medium' | 'high'
                     updated_at?: string
                 }
+                Relationships: []
             }
+        }
+        Views: {
+            [_ in never]: never
+        }
+        Functions: {
+            [_ in never]: never
+        }
+        Enums: {
+            [_ in never]: never
+        }
+        CompositeTypes: {
+            [_ in never]: never
         }
     }
 }
